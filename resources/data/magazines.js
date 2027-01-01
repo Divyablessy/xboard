@@ -1,5 +1,5 @@
 magazines = [
-  "https://flipboard.com/@thehindu/the-hindu-f6nlh2c8z.rss",
+  "https://assessment-rss.s3.ap-south-1.amazonaws.com/coronavirus.rss",
   "https://flipboard.com/@dfletcher/india-tech-b2meqpd6z.rss",
   "https://flipboard.com/@thehindu/sportstarlive-rj3ttinvz.rss"
 ]
